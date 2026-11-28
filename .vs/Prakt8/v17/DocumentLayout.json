@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\prakt8\\validationrules\\notemptyrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|solutionrelative:prakt8\\validationrules\\notemptyrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\prakt8\\trainingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|solutionrelative:prakt8\\trainingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\prakt8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|solutionrelative:prakt8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\prakt8\\validationrules\\loadrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|solutionrelative:prakt8\\validationrules\\loadrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|c:\\users\\dashi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0442\u0440\u043F\u043E\\prakt8\\prakt8\\validationrules\\durationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|solutionrelative:prakt8\\validationrules\\durationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\prakt8\\validationrules\\futuredaterule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|solutionrelative:prakt8\\validationrules\\futuredaterule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\prakt8\\trainingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|solutionrelative:prakt8\\trainingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\prakt8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|solutionrelative:prakt8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\prakt8\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4895991A-213D-4502-B57C-C055FF09FE18}|Prakt8\\Prakt8.csproj|solutionrelative:prakt8\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainingWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\TrainingWindow.xaml",
+              "RelativeDocumentMoniker": "Prakt8\\TrainingWindow.xaml",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\TrainingWindow.xaml",
+              "RelativeToolTip": "Prakt8\\TrainingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T17:14:37.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DurationRule.cs",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\ValidationRules\\DurationRule.cs",
+              "RelativeDocumentMoniker": "Prakt8\\ValidationRules\\DurationRule.cs",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\ValidationRules\\DurationRule.cs",
+              "RelativeToolTip": "Prakt8\\ValidationRules\\DurationRule.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:07:42.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FutureDateRule.cs",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\ValidationRules\\FutureDateRule.cs",
+              "RelativeDocumentMoniker": "Prakt8\\ValidationRules\\FutureDateRule.cs",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\ValidationRules\\FutureDateRule.cs",
+              "RelativeToolTip": "Prakt8\\ValidationRules\\FutureDateRule.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:06:54.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoadRule.cs",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\ValidationRules\\LoadRule.cs",
+              "RelativeDocumentMoniker": "Prakt8\\ValidationRules\\LoadRule.cs",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\ValidationRules\\LoadRule.cs",
+              "RelativeToolTip": "Prakt8\\ValidationRules\\LoadRule.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:08:29.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotEmptyRule.cs",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\ValidationRules\\NotEmptyRule.cs",
+              "RelativeDocumentMoniker": "Prakt8\\ValidationRules\\NotEmptyRule.cs",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\ValidationRules\\NotEmptyRule.cs",
+              "RelativeToolTip": "Prakt8\\ValidationRules\\NotEmptyRule.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:06:16.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Prakt8\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\MainWindow.xaml",
+              "RelativeToolTip": "Prakt8\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T16:56:32.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrainingWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\TrainingWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Prakt8\\TrainingWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\TrainingWindow.xaml.cs",
+              "RelativeToolTip": "Prakt8\\TrainingWindow.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwGwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T17:16:10.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Prakt8\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Prakt8\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAFQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T16:56:30.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Training.cs",
+              "DocumentMoniker": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\Models\\Training.cs",
+              "RelativeDocumentMoniker": "Prakt8\\Models\\Training.cs",
+              "ToolTip": "C:\\Users\\dashi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0422\u0420\u041F\u041E\\Prakt8\\Prakt8\\Models\\Training.cs",
+              "RelativeToolTip": "Prakt8\\Models\\Training.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwDsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T16:57:58.235Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

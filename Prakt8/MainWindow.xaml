@@ -1,0 +1,96 @@
+﻿<Window x:Class="Prakt8.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Prakt8"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Верхняя панель (Заголовок + Кнопки) -->
+        <Grid Grid.Row="0" Margin="0,0,0,10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Column="0" Text="Тренировочный дневник" 
+                       FontSize="20" FontWeight="Bold" Foreground="#2A4D9B" 
+                       VerticalAlignment="Center"/>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal">
+                <Button Content="Записать тренировку" Width="150" Height="30" Margin="5,0,0,0" 
+                        Background="#FF7F50" Foreground="White" Click="AddTraining_Click"/>
+                <Button Content="Изменить тренировку" Width="150" Height="30" Margin="5,0,0,0" 
+                        Background="#FF7F50" Foreground="White" Click="EditTraining_Click"/>
+                <Button Content="Удалить тренировку" Width="150" Height="30" Margin="5,0,0,0" 
+                        Background="#D32F2F" Foreground="White" Click="DeleteTraining_Click"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- Центральная часть (Таблица) -->
+        <Border Grid.Row="1" BorderBrush="Gray" BorderThickness="1">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="35"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- Шапка таблицы (Синяя) -->
+                <Grid Grid.Row="0" Background="#2A4D9B">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="2*"/>
+                        <ColumnDefinition Width="1.2*"/>
+                        <ColumnDefinition Width="2*"/>
+                        <ColumnDefinition Width="1.2*"/>
+                        <ColumnDefinition Width="1.2*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="Тип тренировки" Foreground="White" FontWeight="Bold" VerticalAlignment="Center" Margin="10,0"/>
+                    <TextBlock Grid.Column="1" Text="Нагрузка" Foreground="White" FontWeight="Bold" VerticalAlignment="Center" Margin="10,0"/>
+                    <TextBlock Grid.Column="2" Text="Описание" Foreground="White" FontWeight="Bold" VerticalAlignment="Center" Margin="10,0"/>
+                    <TextBlock Grid.Column="3" Text="Дата" Foreground="White" FontWeight="Bold" VerticalAlignment="Center" Margin="10,0"/>
+                    <TextBlock Grid.Column="4" Text="Время" Foreground="White" FontWeight="Bold" VerticalAlignment="Center" Margin="10,0"/>
+                </Grid>
+
+                <!-- Список (в одну строку) -->
+                <ListBox Grid.Row="1" x:Name="TrainingsList" BorderThickness="0" MouseDoubleClick="EditTraining_Click">
+                    <ListBox.ItemContainerStyle>
+                        <Style TargetType="ListBoxItem">
+                            <Setter Property="Padding" Value="0"/>
+                            <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                        </Style>
+                    </ListBox.ItemContainerStyle>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid Height="30">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="2*"/>
+                                    <ColumnDefinition Width="1.2*"/>
+                                    <ColumnDefinition Width="2*"/>
+                                    <ColumnDefinition Width="1.2*"/>
+                                    <ColumnDefinition Width="1.2*"/>
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Grid.Column="0" Text="{Binding Type}" VerticalAlignment="Center" Margin="10,0"/>
+                                <TextBlock Grid.Column="1" Text="{Binding Load}" VerticalAlignment="Center" Margin="10,0"/>
+                                <TextBlock Grid.Column="2" Text="{Binding Description}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="10,0"/>
+                                <TextBlock Grid.Column="3" Text="{Binding DateText}" VerticalAlignment="Center" Margin="10,0"/>
+                                <TextBlock Grid.Column="4" Text="{Binding DurationHoursText}" VerticalAlignment="Center" Margin="10,0"/>
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Grid>
+        </Border>
+
+        <!-- Нижняя панель (Статус-бар) -->
+        <Border Grid.Row="2" BorderBrush="Gray" BorderThickness="1" Margin="0,10,0,0" Background="White">
+            <TextBlock x:Name="StatusText" Text="Записано тренировок: 0" Margin="10,5" Foreground="#555"/>
+        </Border>
+    </Grid>
+</Window>
